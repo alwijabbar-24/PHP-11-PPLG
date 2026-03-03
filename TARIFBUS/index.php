@@ -35,7 +35,7 @@
                         echo "Nama Bus = ".$Namabus;
                         echo "<br>";
                         echo  "Jurusan = ".$Jurusan;
-                        echo "<br>";
+                        echo  "<br>";
                         echo  "Tarif =".$tarif;
                         echo "<br>";
                         echo "=============================";
